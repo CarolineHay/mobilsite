@@ -1,0 +1,152 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*************** fonts ******************/
+@font-face {
+  font-family: "gorditasbold";
+  src:
+    url("fonts/webfontkit-20260205-102101/gorditas-bold-webfont.woff2") format("woff2"),
+    url("fonts/webfontkit-20260205-102101/gorditas-bold-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/*************** farver ******************/
+
+.color1 {
+  color: #edf5ce;
+}
+.color2 {
+  color: #535c39;
+}
+.color3 {
+  color: #a3b471;
+}
+.color4 {
+  color: #4e97ad;
+}
+.color5 {
+  color: #c3ebf7;
+}
+.colors6 {
+  color: #a2cbd8;
+}
+.color7 {
+  color: #c2d685;
+}
+.color8 {
+  color: #9faf6d;
+}
+
+/*************** struktur ******************/
+body {
+  padding-inline: 1.5rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  background-color: #edf5ce;
+}
+
+img {
+  padding-block: 1rem;
+}
+
+/*************** overskrifter ******************/
+h1 {
+  margin-block: 2rem 1rem;
+  color: #535c39;
+  font-family: "Sniglet", system-ui;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 4rem;
+  background-color: #a3b471;
+}
+
+.komponenter {
+  font-size: 3.6rem;
+}
+
+.operativsystemer {
+  font-size: 2.62rem;
+}
+
+.min_computer {
+  font-size: 3.4rem;
+}
+
+h2 {
+  font-family: "gorditasbold";
+  color: #535c39;
+  font-size: 2rem;
+  background-color: #a3b471;
+}
+
+h3 {
+  font-family: "gorditasbold";
+  color: #535c39;
+  padding-top: 0.8rem;
+}
+
+/*************** tekst ******************/
+p {
+  margin-block: 1rem 0.8rem;
+  font-size: 1rem;
+  font-family: "Comfortaa", sans-serif;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  line-height: 1.5rem;
+}
+
+.link {
+  font-size: 0.9rem;
+  line-height: 0rem;
+}
+
+a {
+  line-height: 1.5rem;
+  font-family: "Comfortaa", sans-serif;
+  text-decoration: none;
+  color: #535c39;
+}
+
+ul {
+  color: #4e97ad;
+}
+
+dl {
+  line-height: 1.5rem;
+  font-family: "Comfortaa", sans-serif;
+}
+
+dd {
+  margin-bottom: 1rem;
+  text-indent: 0.3rem;
+}
+
+/*************** header & footer ******************/
+
+header {
+  padding: 2rem;
+  padding-block: 1rem;
+}
+footer {
+  margin-block: 1rem 1rem;
+  padding: 2rem;
+  background-color: #c2d685;
+  outline: 3px dotted #9faf6d;
+}
+footer p {
+  font-family: "Sniglet", system-ui;
+  font-weight: bold;
+  color: #535c39;
+  font-size: 1.5rem;
+}
